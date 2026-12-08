@@ -28,7 +28,7 @@ arrow-select = "59.2"
 
 # Symbolication stack — all MIT or MIT/Apache-2.0 (zero copyleft); pinned to the
 # co-versioned addr2line/object/gimli set.
-object = { version = "0.40", default-features = false, features = ["read", "std", "compression"] }
+object = { version = "0.41", default-features = false, features = ["read", "std", "compression"] }
 addr2line = { version = "0.27", default-features = false, features = ["std", "fallible-iterator", "smallvec", "rustc-demangle", "cpp_demangle"] }
 gimli = { version = "0.34", default-features = false, features = ["read", "std", "endian-reader"] }
 # PDB types come from the `pdb2` fork that `pdb-addr2line` re-exports (as

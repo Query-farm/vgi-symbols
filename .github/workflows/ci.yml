@@ -160,7 +160,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Install Rust toolchain (pinned MSRV)
-        uses: dtolnay/rust-toolchain@1.97
+        uses: dtolnay/rust-toolchain@1.120
 
       - uses: Swatinem/rust-cache@v2
         with:

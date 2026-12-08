@@ -24,7 +24,7 @@ arrow = { version = "59.2", default-features = false, features = ["ipc"] }
 arrow-array = "59.2"
 arrow-buffer = "59.2"
 arrow-schema = "59.2"
-arrow-select = "59.2"
+arrow-select = "60.2"
 
 # Symbolication stack — all MIT or MIT/Apache-2.0 (zero copyleft); pinned to the
 # co-versioned addr2line/object/gimli set.

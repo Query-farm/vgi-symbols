@@ -20,7 +20,7 @@ repository = "https://github.com/Query-farm/vgi-symbols"
 # it off the SDK falls back to its `fs` store.
 vgi = { version = "0.53.2", default-features = false, features = ["transport-http", "blob-vendor", "catalog-publication"] }
 vgi-rpc = { version = "0.33.1", default-features = false, features = ["macros", "stream-codec"] }
-arrow = { version = "59.2", default-features = false, features = ["ipc"] }
+arrow = { version = "60.2", default-features = false, features = ["ipc"] }
 arrow-array = "59.2"
 arrow-buffer = "59.2"
 arrow-schema = "59.2"
